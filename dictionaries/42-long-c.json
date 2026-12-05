@@ -1,0 +1,18 @@
+{
+	"__meta": {
+		"source": "42-long-c.json"
+	},
+	"Save your work, then sign out and back in. Your setup will be waiting here.": "保存你的工作，然后退出登录并重新登录。你的设置会在这里等待。",
+	"Scoped to one repository, project, or workspace. Create it in that item's Bitbucket settings.": "限定于单个仓库、项目或工作区。请在该项目的 Bitbucket 设置中创建。",
+	"Select the existing project that matches the original session folder. A separate working copy will retain native history, branches and tool records. The active branch is displayed with supported attachments; the full archive remains available here. Nothing starts until you send a message, and imported history stays out of cloud sync.": "选择与原始会话文件夹匹配的现有项目。单独的工作副本将保留原生历史、分支和工具记录。活动分支会连同受支持的附件一起显示；完整归档仍可在此处获取。在你发送消息之前不会启动任何内容，且导入的历史不会进入云端同步。",
+	"Send activity from this environment to your mobile clients for push notifications and Live Activities.": "将此环境的活动发送到你的移动客户端，用于推送通知和实时活动。",
+	"Send activity to mobile notifications and Live Activities without Cloud connection.": "无需云端连接即可将活动发送到移动通知和实时活动。",
+	"Show a toast when another thread finishes, fails, or needs input or approval while this app has focus.": "当此应用处于焦点状态时，如果其他对话完成、失败或需要输入/批准，则显示提示。",
+	"Show diffs stacked or side by side. The toggle in the diff toolbar changes this too.": "以堆叠或并排方式显示差异。差异工具栏中的开关也会更改此项。",
+	"Show pressed keys and shortcuts in new recordings. Password fields are excluded.": "在新录制中显示按下的按键和快捷键。密码字段除外。",
+	"Show the floating preview when an agent opens a browser or device unless the agent says otherwise.": "当智能体打开浏览器或设备时显示浮动预览，除非智能体另有说明。",
+	"Show the quota of every account the hub pools, next to the providers on": "显示 Hub 汇聚的每个账户的配额，位于提供方的",
+	"Sign in with your DeepAI account. This opens your browser and brings you right back.": "使用你的 DeepAI 账户登录。这会打开浏览器并直接带你返回。",
+	"Snooze usage-limit stops until the reported reset time. Combine with auto-resume to continue when they wake.": "将用量限制停止暂缓到报告的重置时间。与自动恢复结合使用，可在唤醒时继续。",
+	"Start with files expanded or collapsed when opening diffs or a pull request's Code tab.": "打开差异或拉取请求的“代码”标签页时，文件默认展开或折叠。"
+}
