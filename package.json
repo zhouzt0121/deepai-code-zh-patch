@@ -1,23 +1,20 @@
 {
-	"name": "deepai-code-ja-patch",
-	"version": "0.3.50-1",
-	"description": "Unofficial Japanese UI patch for DeepAI Code desktop (Windows). Patches your locally installed app; nothing is redistributed.",
-	"license": "MIT",
+	"name": "deepai-code-zh-patch",
+	"version": "0.3.57-1",
+	"private": true,
+	"type": "module",
+	"description": "非官方 DeepAI Code 桌面版简体中文界面补丁（就地改写 server.asar 中的界面文案）",
 	"bin": {
-		"deepai-code-ja-patch": "bin/patch.mjs"
+		"deepai-code-zh-patch": "bin/patch.mjs"
+	},
+	"scripts": {
+		"status": "node bin/patch.mjs status",
+		"apply": "node bin/patch.mjs apply",
+		"restore": "node bin/patch.mjs restore",
+		"build": "node bin/patch.mjs build"
 	},
 	"engines": {
 		"node": ">=20"
 	},
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/TomoyaSasao12/deepai-code-ja-patch"
-	},
-	"keywords": [
-		"deepai",
-		"deepai-code",
-		"japanese",
-		"i18n",
-		"patch"
-	]
+	"license": "MIT"
 }

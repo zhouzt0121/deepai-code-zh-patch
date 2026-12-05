@@ -40,6 +40,14 @@
 		"0.3.53": {
 			"status": "tested",
 			"dictionaryRevision": 1
+		},
+		"0.3.56": {
+			"status": "tested",
+			"dictionaryRevision": 1
+		},
+		"0.3.57": {
+			"status": "tested",
+			"dictionaryRevision": 1
 		}
 	}
 }
